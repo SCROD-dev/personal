@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Digital Apartment</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Indie+Flower&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="background-music">
+        <iframe width="0" height="0" src="https://www.youtube.com/embed/LXb3EKWsInQ?autoplay=1&loop=1&controls=0&mute=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+
+    <div id="room-container">
+        <img src="https://images.unsplash.com/photo-1618221195791-74892ad00af6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Cozy Room Background" id="room-background">
+
+        <div class="interactive-item" id="photo-frame-area" data-modal="locket-modal"></div>
+        <div class="interactive-item" id="journal-area" data-modal="journal-modal"></div>
+        <div class="interactive-item" id="corkboard-area" data-modal="corkboard-modal"></div>
+        <div class="interactive-item" id="gashapon-area" data-modal="gashapon-modal"></div>
+        
+    </div>
+
+    <div id="locket-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>My Day, Right Now!</h2>
+            <img src="" alt="Today's Photo" id="locket-photo">
+            <p id="locket-caption"></p>
+            <p class="timestamp" id="locket-timestamp"></p>
+        </div>
+    </div>
+
+    <div id="journal-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>My Journal For You</h2>
+            <div class="journal-entry">
+                <h3>When You're Feeling Stressed...</h3>
+                <p>Hey my love, if you're reading this, it means things are a bit overwhelming. Remember to take a deep breath. Your best is always enough, and you're so incredibly capable. I believe in you, and I'm always here. </p>
+            </div>
+            <div class="journal-entry">
+                <h3>When You're Doubting Yourself...</h3>
+                <p>My amazing girl, please don't let those negative thoughts win. You are brilliant, kind, and so uniquely wonderful. The world is better with you in it, and you light up my life every single day. Look at all you've accomplished! I see you, and I adore you.</p>
+            </div>
+            <div class="journal-entry">
+                <h3>Just Because I Love You...</h3>
+                <p>No special reason for this one, other than to remind you how much you mean to me. You make my heart happy, and I think about you all the time. Sending you the biggest virtual hug right now!</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="corkboard-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Our Memories</h2>
+            <div class="photo-grid">
+                </div>
+        </div>
+    </div>
+
+    <div id="gashapon-modal" class="modal">
+        <div class="modal-content gashapon-content">
+            <span class="close-button">&times;</span>
+            <h2>Your Daily Dose of Love!</h2>
+            <div class="gashapon-machine">
+                <img src="https://via.placeholder.com/150x200/ff6f61/ffffff?text=GashaponMachine" alt="Gashapon Machine" id="gashapon-machine-img">
+                <button id="gashapon-button">Turn Handle!</button>
+                <div id="capsule-chute"></div>
+                <div id="prize-display">
+                    <p id="prize-text"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
